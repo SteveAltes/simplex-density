@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the revision used. Research direction: Steve Altes and Remy Altes. Mathematics, computation, code, writing, and initial self-review: Perplexity Computer."
+title: "Density tolerance for nine-dimensional simplices"
+authors:
+  - family-names: Altes
+    given-names: Steve
+  - family-names: Altes
+    given-names: Remy
+abstract: "A computer-assisted proof that every nondegenerate nine-dimensional simplex with volume density between m and (191/169)m has at least two stable facets."
+keywords:
+  - convex geometry
+  - simplices
+  - static equilibrium
+  - semidefinite programming
+  - exact certificates

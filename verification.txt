@@ -1,0 +1,7 @@
+Parent maps: 362880  Rooted tree shapes: 719
+All 719 matrices positive definite. All 7190 leading determinants positive.
+Strict planar witness verified. Ratio numerator: 2050755164929716059086262570 denominator: 999999999999784001589949922434
+0.002050755164 < C_10 < 0.002050755165. Other shapes: ratio > 0.0028.
+16 directional matrices: 160 more positive leading determinants. Net bound PASS.
+Barycentric ratio 1034/1000 certified. PASS
+Both scalar identities and exact ratio 191/169: PASS.

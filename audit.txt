@@ -1,0 +1,6 @@
+Unrooted trees: 106  Rooted trees: 719
+PASS: all 719 characteristic polynomials and planar Gram witness
+PASS: 16 directional characteristic polynomials, 18 grid indices
+mean 11/200 : A, B, C = 191/200 7637/40000 987/10000
+mean -11/200 : A, B, C = 169/200 7637/40000 4287/10000
+PASS: majorant, both cubic signs, density ratio 191/169
